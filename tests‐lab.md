@@ -270,7 +270,7 @@ Attendu :
 
 ---
 
-# 🎯 Ce que couvre toute la checklist
+#  Ce que couvre toute la checklist
 
 * disponibilité API
 * dérive / drift / drift_long
@@ -505,7 +505,7 @@ Attendu :
 
 ---
 
-# 5️⃣ Tests chaos – Observabilité dégradée
+# 5)Tests chaos – Observabilité dégradée
 
 ## 5.1. Collector down (perte traces + métriques)
 
