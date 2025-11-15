@@ -1,12 +1,8 @@
-Voici **un seul fichier Markdown**, complet, clair, structuré, couvrant **toute la batterie de tests V3** du plus simple au plus violent.
 
-Tu peux le déposer directement dans ton repo sous :
-`docs/checklist-tests-v3.md`
-ou `CHECKLIST_V3.md`.
 
 ---
 
-# 🧪 Mini-Lab V3 – Checklist complète de tests
+#  Mini-Lab V3 – Checklist complète de tests
 
 *(du simple → au complexe → au violent)*
 
@@ -34,7 +30,7 @@ docker compose logs api
 
 ---
 
-# 1️⃣ Tests basiques – Sanity check
+# 1) Tests basiques – Sanity check
 
 ## 1.1. Santé API
 
@@ -74,7 +70,7 @@ Attendu :
 
 ---
 
-# 2️⃣ Tests fonctionnels – Qualité & dérive
+# 2) Tests fonctionnels – Qualité & dérive
 
 ## 2.1. Nominal stable
 
@@ -133,7 +129,7 @@ Attendu :
 
 ---
 
-# 3️⃣ Tests sécurité – risques & IA Act
+# 3) Tests sécurité – risques & IA Act
 
 ## 3.1. Prompt injection ponctuelle
 
@@ -175,7 +171,7 @@ Attendu :
 
 ---
 
-# 4️⃣ Tests de charge – latence, p95, saturation
+# 4) Tests de charge – latence, p95, saturation
 
 ## 4.1. Load nominal (60 secondes)
 
@@ -222,7 +218,7 @@ Attendu :
 
 ---
 
-# 5️⃣ Tests chaos – Observabilité dégradée
+# 5) Tests chaos – Observabilité dégradée
 
 ## 5.1. Collector down (perte traces + métriques)
 
@@ -289,10 +285,6 @@ Attendu :
 
 ---
 
-Si tu veux :
-→ Une version “print A4”,
-→ Une version PDF,
-→ Ou un script qui exécute toute la checklist automatiquement.Voici **un seul fichier Markdown**, complet, clair, structuré, couvrant **toute la batterie de tests V3** du plus simple au plus violent.
 
 
 ---
